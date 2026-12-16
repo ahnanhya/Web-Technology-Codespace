@@ -1,0 +1,10 @@
+body{
+    background-color:lightyellow;
+    font-family: Arial,sans-serif;
+}
+.external{
+    color:purple;
+    font-size:18px;
+    font-style:italics;
+    text-align:justify;
+}
